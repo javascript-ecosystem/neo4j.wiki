@@ -13,6 +13,7 @@ Welcome to the neo4j wiki!
 3. https://github.com/javascript-ecosystem/neo4j/blob/main/software-framework.cypher
 - https://app.raindrop.io/my/19626279/%22%23Software%20framework%22%20
 
-4. https://github.com/javascript-ecosystem/neo4j/blob/main/SOFTWARE_FRAMEWORK_FOR.cypher
+4. https://github.com/javascript-ecosystem/neo4j/blob/main/software-package.cypher
 
-5. https://github.com/javascript-ecosystem/neo4j/blob/main/software-package.cypher
+5. https://github.com/javascript-ecosystem/neo4j/blob/main/relationships.cypher
+
