@@ -1,8 +1,8 @@
 Welcome to the neo4j wiki!
 
-# documentation https://app.raindrop.io/my/23754151
-# github repository https://app.raindrop.io/my/23664211
-# software development documentation https://app.raindrop.io/my/19626279
+- documentation https://app.raindrop.io/my/23754151
+- github repository https://app.raindrop.io/my/23664211
+- software development documentation https://app.raindrop.io/my/19626279
 
 1. https://github.com/javascript-ecosystem/neo4j/blob/main/programming-language.cypher 
 - https://app.raindrop.io/my/19626279/%22%23Programming%20language%22%20?
